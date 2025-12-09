@@ -1,0 +1,21 @@
+{
+  "name": "aol-express-persistent",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true,
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "cross-env-shell PYTHON_BIN=\"$PYTHON_BIN\" nodemon --watch ../src --watch app.js --exec \"node app.js\"",
+    "lint": "echo \"no linter configured\"",
+    "test": "echo \"no tests configured\""
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  },
+  "devDependencies": {
+    "nodemon": "^2.0.22",
+    "cross-env": "^7.0.3",
+    "cross-env-shell": "^7.0.3"
+  }
+}
