@@ -1,0 +1,10 @@
+faiss-cpu
+sentence-transformers
+scikit-learn
+pandas
+numpy
+joblib
+python-dotenv
+openai
+tqdm
+fastapi
